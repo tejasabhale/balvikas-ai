@@ -151,9 +151,6 @@ export default function Layout() {
             </div>
             <div>
               <span className="font-bold text-slate-900 text-base">Balvikas AI</span>
-              <span className="ml-2 text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">
-                Prototype
-              </span>
             </div>
           </div>
           <button
@@ -165,13 +162,6 @@ export default function Layout() {
           </button>
         </header>
 
-        {/* Prototype Banner on Desktop */}
-        <div className="hidden lg:flex items-center justify-between px-8 py-2.5 bg-white border-b border-stone-200/70 text-xs text-slate-600">
-          <span>
-            <strong className="text-emerald-800">Anganwadi Growth &amp; Nutrition Portal</strong> —
-            Smart Growth Monitoring for Every Child
-          </span>
-        </div>
 
         <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
           <Outlet />
